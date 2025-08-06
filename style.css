@@ -1,0 +1,217 @@
+body{
+    overflow: hidden;
+    margin:0;
+    background-color: hsl(270, 20%, 96%);
+    width:100vw;
+    height: 100vh;
+    font-size: 16px;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    box-sizing: border-box;
+}
+
+.container{
+    display:flex;
+    justify-content: space-evenly;
+}
+.center-pane{
+    flex:3;
+}
+.center-pane h1{
+    color:hsl(271, 36%, 24%);
+    margin-top: 60%;
+}
+.center-pane p{
+    opacity:0.5;
+    line-height: 1.5;
+    font-size: 14px;
+}
+.left-pane,.right-pane{
+    flex:3.5;
+    height: 90vh;
+}
+
+.left-pane{
+    background-image: linear-gradient(to right, blueviolet,rgb(186, 64, 235));
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    margin-left: -2%;
+}
+.right-pane{
+    background-image: linear-gradient(to right, blueviolet,rgb(186, 64, 235));
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    margin-left:6%;
+    transform:rotate(180deg);
+    position:relative;
+    top:70px;
+    opacity:0.1;
+}
+
+
+.mobile-outline{
+    background-color: hsl(0, 100%, 100%);
+    border-radius: 30px;
+    width: 17%;
+    height: 79%;
+    position:absolute;
+    top:4.5vw;
+    left: 16vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: -1px -1px  -5px  rgb(221, 220, 220);
+}
+.div0
+{
+    width:20%;
+    background-color: white;
+    position: relative;
+    top:-1px;
+    z-index: 1;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border:1px solid rgb(23, 24, 23);
+}
+
+.mobile-outline .div{
+    height: 100%;
+    width:90%;
+max-width:97%;
+max-height: 97%;
+border:1px solid rgb(228, 225, 225);
+background-color: hsl(270, 20%, 96%);
+border-radius:30px;
+
+}
+
+.mobile-outline .div1{
+max-width:100%;
+height:12%;
+background-image: linear-gradient(to  top right,hsl(264, 100%, 61%),hsl(293, 100%, 63%)) ;
+border-radius: 30px 30px 5px 5px;
+display:flex;
+align-items: center;
+justify-content: space-between;
+color:hsl(0, 100%, 100%);
+padding:3px;
+}
+
+.div1 img{
+    
+    width:20%;
+    height:70%;
+    border:none;
+    outline : 2px solid hsl(0, 100%, 100%);
+    border-radius: 50%;
+    outline-offset: 2px;
+}
+.div1 div p{
+    font-size: 14px;
+}
+.div1 div span{
+    opacity:0.8;
+    font-size: 10px;
+    margin-top: -10%;
+}
+.chat_details{
+    padding:5px;
+}
+.person1{
+font-size:10px;
+color:hsl(276, 55%, 52%);
+max-width:70%;
+background-color: rgb(231, 229, 229);
+border-radius: 8px;
+padding:8px;
+margin-top: 3%;
+display: inline-block;
+width:auto
+}
+.person2{
+font-size:10px;
+color:hsl(270, 7%, 64%);
+max-width:90%;
+background-color: hsl(0, 100%, 100%);
+border-radius: 8px;
+padding:8px;
+margin-left: 20%;
+margin-top: 2%;
+display: inline-block;
+width:auto
+}
+
+
+.mobile-outline .div2{
+max-width:85%;
+background-image: linear-gradient(to top right,hsl(264, 100%, 61%),hsl(293, 100%, 63%)) ;
+border-radius: 10px;
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+color:hsl(0, 100%, 100%);
+padding:-10px;
+max-height: 30px;
+margin-top: 3%;
+}
+
+.radio_button{
+background-color: transparent;
+border:1px solid white;
+border-radius: 50%;
+width:10px;
+height:10px;
+cursor: pointer;
+}
+.time{
+opacity: 0.7;
+font-size:10px;
+flex:9;
+margin-left: 7%;
+}
+.amount{
+font-weight: 700;
+}
+
+.message{
+    display: inline-block;
+    color:hsl(240, 0%, 53%);
+    background-color: hsl(0, 100%, 100%);
+    outline: none;
+    padding:10px;
+    margin-top: 3%;
+    border-radius: 20px;
+    border:1px solid rgb(212, 210, 210);
+    font-size: 10px;
+    width:80%;
+    max-width:100%;
+}
+
+.img{
+    width:40px;
+    height:40px;
+    max-width: 50px;
+    max-height: 50px;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+
+div .img:first-child{
+    margin-left: 30%;
+    
+}
+.arrow{
+    color:hsl(0, 100%, 100%);
+    background-color: hsl(271, 36%, 24%);
+    border-radius: 50%;
+    width:2vw;
+    height:2vw;
+    text-align: center;
+    position:relative;
+    top:-45px;
+    margin-left: 72%;
+}
+.arrow p{
+    cursor: pointer;
+}
